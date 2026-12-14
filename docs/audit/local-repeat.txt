@@ -1,0 +1,31 @@
+{
+  actions: [ 'Saturn' ],
+  provider: 'ollama',
+  model: 'phi4-mini:latest',
+  cached: false,
+  failures: [],
+  ms: 9281
+}
+{
+  n: 382,
+  max: 243.39999999999964,
+  start: 5032.79999999702,
+  elapsed: 9954
+}
+AION INTELLIGENCE
+ollama
+Execute
+Show Saturn
+Open Mars
+
+Complete
+
+Selected Saturn
+
+Executing · Saturn
+
+ollama · phi4-mini:latest · 9281 ms
+
+Planning · ollama
+
+Take me to Saturn

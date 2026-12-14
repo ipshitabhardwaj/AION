@@ -1,0 +1,4 @@
+{"at":"2026-12-14T06:01:54.445Z","test":"config","health":{"gemini":false,"model":null}}
+{"at":"2026-12-14T06:02:04.700Z","test":"page error","message":"Failed to fetch dynamically imported module: http://127.0.0.1:8219/assets/Genesis-YpxRGWXy.js"}
+{"at":"2026-12-14T06:02:07.246Z","test":"cold navigation","screen":""}
+{"at":"2026-12-14T06:02:10.282Z","test":"network restored","screen":""}

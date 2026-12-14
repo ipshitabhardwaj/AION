@@ -1,0 +1,4 @@
+{"at":"2026-12-14T06:06:13.305Z","test":"config","health":{"gemini":false,"model":null}}
+{"at":"2026-12-14T06:06:28.065Z","test":"cold navigation","screen":"AION\nObservatory\nChronos\nGenesis\nPathfinder\nExhibition\nGENESIS\nNearly circular\nInitial conditions\nOrbital mechanics\nGravity comparison\nAsteroid encounter\nStellar mass\n1 M☉\nPlanet mass\n1 M⊕\nInitial spe"}
+{"at":"2026-12-14T06:06:31.131Z","test":"network restored","screen":"AION\nObservatory\nChronos\nGenesis\nPathfinder\nExhibition\nGENESIS\nNearly circular\nInitial conditions\nOrbital mechanics\nGravity comparison\nAsteroid encounter\nStellar mass\n1 M☉\nPlanet mass\n1 M⊕\nInitial spe"}
+{"at":"2026-12-14T06:06:44.852Z","test":"network interruption and restored health"}

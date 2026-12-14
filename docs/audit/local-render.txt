@@ -1,0 +1,39 @@
+{
+  actions: [ 'Observatory', 'Pathfinder', 'Laboratory', 'Sun' ],
+  provider: 'ollama',
+  model: 'phi4-mini:latest',
+  cached: false,
+  failures: [],
+  ms: 33438
+}
+{
+  n: 1698,
+  max: 277.90000000000146,
+  start: 4687.399999991059,
+  elapsed: 33976.29999999702
+}
+AION INTELLIGENCE
+ollama
+Execute
+Show Saturn
+Open Mars
+
+Complete
+
+Selected Sun
+
+Executing · Sun
+
+Opened Laboratory
+
+Executing · Laboratory
+
+Opened Pathfinder
+
+Executing · Pathfinder
+
+Opened Observatory
+
+Executing · Observatory
+
+ollama · phi4-mini:latest · 33438 ms

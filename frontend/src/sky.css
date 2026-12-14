@@ -1,0 +1,101 @@
+.planet {
+  font: 500 13px Inter;
+  letter-spacing: 0.02em;
+  color: #e4edff;
+  text-shadow: 0 1px 6px black;
+  padding: 5px;
+}
+.selector {
+  position: absolute;
+  top: 6%;
+  right: var(--edge);
+  z-index: 4;
+}
+.selector > button {
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 9px;
+}
+.selector svg:first-child {
+  color: var(--cyan);
+}
+.selector section {
+  margin-top: 8px;
+  max-height: 62vh;
+  overflow: auto;
+  padding: 7px;
+}
+.selector section button {
+  width: 100%;
+  justify-content: start;
+}
+.selector img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.scale,
+.tips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9eafc6;
+  font-size: 12px;
+}
+.scale svg,
+.tips svg {
+  width: 15px;
+  height: 15px;
+}
+.tips {
+  position: absolute;
+  bottom: 3%;
+  width: 100%;
+  justify-content: center;
+  pointer-events: none;
+}
+.tips svg:not(:first-child) {
+  margin-left: 14px;
+}
+.transport {
+  bottom: 9%;
+}
+.transport b {
+  font:
+    14px Consolas,
+    monospace;
+  text-align: center;
+  min-width: 33px;
+}
+.transport .icon:first-child {
+  color: #041521;
+  background: var(--cyan);
+  border-radius: 50%;
+}
+.transport .icon:first-child svg {
+  width: 16px;
+  height: 16px;
+}
+@media (max-width: 700px) {
+  .planet {
+    font-size: 10px;
+  }
+  .selector > button {
+    font-size: 11px;
+    padding: 9px;
+    gap: 6px;
+  }
+  .tips {
+    font-size: 10px;
+  }
+  .tips svg:not(:first-child) {
+    margin-left: 3px;
+  }
+  .transport {
+    bottom: 8%;
+  }
+  .scale {
+    font-size: 10px;
+  }
+}

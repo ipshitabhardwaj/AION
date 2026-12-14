@@ -1,0 +1,232 @@
+{
+  "vc": 29785.186897754145,
+  "year": 31557671.48261425,
+  "trajectories": [
+    {
+      "factor": 1,
+      "cycles": 10,
+      "periodDays": 365.2508273450723,
+      "periAU": 0.9999999999999567,
+      "expectedOtherApsisAU": 1,
+      "half": 1.000000479272435,
+      "apoAU": 1.0000004792724426,
+      "closureAU": 0.000020075725296308544,
+      "maxEnergy": 2.3131260863478835e-13,
+      "expectedE": 0,
+      "e": 1.0536712127723509e-8,
+      "type": "Nearly circular"
+    },
+    {
+      "factor": 0.76,
+      "cycles": 1,
+      "periodDays": 215.3072197197607,
+      "periAU": 0.4060743460091298,
+      "expectedOtherApsisAU": 0.40607424071990983,
+      "half": 0.4060743460091298,
+      "apoAU": 0.9999999994581629,
+      "closureAU": 1.5489060874517016e-7,
+      "maxEnergy": 3.792314558006341e-7,
+      "expectedE": 0.4224,
+      "e": 0.4223999996870936,
+      "type": "Elliptical orbit"
+    },
+    {
+      "factor": 1.2,
+      "cycles": 1,
+      "periodDays": 871.5838368373618,
+      "periAU": 1,
+      "expectedOtherApsisAU": 2.571428571428571,
+      "half": 2.5714302165048046,
+      "apoAU": 2.5714302165048046,
+      "closureAU": 0.000012915919327934469,
+      "maxEnergy": 4.195781723950274e-7,
+      "expectedE": 0.43999999999999995,
+      "e": 0.43999999969725934,
+      "type": "Elliptical orbit"
+    },
+    {
+      "factor": 0.25,
+      "cycles": 1,
+      "periodDays": 135.43429194496233,
+      "periAU": 0.03225805999540628,
+      "expectedOtherApsisAU": 0.03225806451612913,
+      "half": 0.03225805999540628,
+      "apoAU": 1.0000000263380318,
+      "closureAU": 3.2644741864259744e-8,
+      "maxEnergy": 0.000010280724045011036,
+      "expectedE": 0.9375,
+      "e": 0.9375000016461247,
+      "type": "Elliptical orbit"
+    }
+  ],
+  "escape": [
+    {
+      "factor": 1.4142125623730952,
+      "expected": "bound",
+      "start": "Elliptical orbit",
+      "end": "Elliptical orbit",
+      "e": 0.9999971869545585,
+      "rAU": 4.819741646936954,
+      "deltaOverInitialK": 7.690340949081866e-9,
+      "displayedError": 3.845167755593856e-9
+    },
+    {
+      "factor": 1.4142135623730951,
+      "expected": "escape",
+      "start": "Escape trajectory",
+      "end": "Escape trajectory",
+      "e": 1.0000000153794004,
+      "rAU": 4.819751440260753,
+      "deltaOverInitialK": 7.689699893325132e-9,
+      "displayedError": 3.844849946662567e-9
+    },
+    {
+      "factor": 1.414214562373095,
+      "expected": "escape",
+      "start": "Escape trajectory",
+      "end": "Escape trajectory",
+      "e": 1.0000028438062056,
+      "rAU": 4.819761233577249,
+      "deltaOverInitialK": 7.689040424696726e-9,
+      "displayedError": 3.844522930833714e-9
+    },
+    {
+      "factor": 1.5,
+      "expected": "escape",
+      "start": "Escape trajectory",
+      "end": "Escape trajectory",
+      "e": 1.2499998427937151,
+      "rAU": 5.635709648265391,
+      "deltaOverInitialK": -7.763272711622485e-8,
+      "displayedError": 6.986945440460221e-7
+    }
+  ],
+  "radial": {
+    "type": "Collision",
+    "depthKm": 0,
+    "time": 5577897.5740715,
+    "analytical": 5577897.551887694,
+    "difference": 0.022183806635439396,
+    "energy": 0.0003130387989270185
+  },
+  "gravity": [
+    {
+      "g": 9.81,
+      "duration": 3.7853386723148037,
+      "peak": 43.261977573904176,
+      "verticalAtContact": -29.134172375408227
+    },
+    {
+      "g": 1.62,
+      "duration": 13.52717389181535,
+      "peak": 59.75308641975309,
+      "verticalAtContact": -13.914021704740868
+    },
+    {
+      "g": 3.71,
+      "duration": 7.276209194860923,
+      "peak": 48.62533692722372,
+      "verticalAtContact": -18.994736112934024
+    },
+    {
+      "g": 8.87,
+      "duration": 4.0376173287382136,
+      "peak": 43.607666290868096,
+      "verticalAtContact": -27.81366570590795
+    },
+    {
+      "g": 24.79,
+      "duration": 2.1478819805501463,
+      "peak": 41.29084308188786,
+      "verticalAtContact": -45.24599429783812
+    }
+  ],
+  "encounters": [
+    {
+      "offset": 0,
+      "speed": 5,
+      "angle": 0,
+      "analyticalPeri": 0,
+      "min": 1,
+      "energy": 0.000013939864138251722,
+      "expected": "Collision",
+      "computed": "Collision",
+      "classificationMatches": true
+    },
+    {
+      "offset": 3,
+      "speed": 5,
+      "angle": 0,
+      "analyticalPeri": 1.5486718774453567,
+      "min": 1.5486729749955301,
+      "energy": 0.000001593782746450148,
+      "expected": "flyby",
+      "computed": "Escape trajectory",
+      "classificationMatches": true
+    },
+    {
+      "offset": 5,
+      "speed": 3,
+      "angle": 0,
+      "analyticalPeri": 1.858641449685046,
+      "min": 1.858641741424444,
+      "energy": 0.0000036112404037760037,
+      "expected": "bound",
+      "computed": "Elliptical orbit",
+      "classificationMatches": true
+    },
+    {
+      "offset": 7,
+      "speed": 8,
+      "angle": -20,
+      "analyticalPeri": 2.472912764547299,
+      "min": 2.4729147109771126,
+      "energy": 2.743372125805759e-7,
+      "expected": "flyby",
+      "computed": "Escape trajectory",
+      "classificationMatches": true
+    },
+    {
+      "offset": 4,
+      "speed": 6,
+      "angle": -20,
+      "analyticalPeri": 0.03276953667389646,
+      "min": 1,
+      "energy": 0.000007845263186056279,
+      "expected": "Collision",
+      "computed": "Collision",
+      "classificationMatches": true
+    },
+    {
+      "offset": 0,
+      "speed": 15,
+      "angle": 0,
+      "analyticalPeri": 0,
+      "min": 1,
+      "energy": 0.0000011259532405927362,
+      "expected": "Collision",
+      "computed": "Collision",
+      "classificationMatches": true
+    },
+    {
+      "offset": 7,
+      "speed": 15,
+      "angle": 0,
+      "analyticalPeri": 6.8797051890551435,
+      "min": 6.879711511706419,
+      "energy": 3.179610361324715e-8,
+      "expected": "flyby",
+      "computed": "Escape trajectory",
+      "classificationMatches": true
+    }
+  ],
+  "rover": {
+    "completed": 500,
+    "maxSteps": 56,
+    "minBattery": 47,
+    "unaccounted": 0,
+    "comparisons": 600,
+    "blocked": 100,
+    "afterStorm": 100
+  }
+}

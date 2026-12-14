@@ -1,0 +1,17 @@
+{"at":"2026-12-14T06:21:02.272Z","test":"failed chunk retried","details":{"blocked":1,"attempts":2}}
+{"at":"2026-12-14T06:21:06.152Z","test":"flyby remained visible","details":{"inside":true,"values":"Separation\n30.31 R⊕\nVelocity\n14.79 km/s\nKinetic\n1.094e+17 J\nPotential\n-2.064e+15 J\nTotal\n1.074e+17 J\nEccentricity\n24.6139\nRelative energy error\n3.239e-8\nElapsed\n4.71 h\nClosest so far\n6.880 R⊕"}}
+{"at":"2026-12-14T06:21:07.234Z","test":"contact UI","details":"Separation\n1.00 R⊕\nVelocity\n18.37 km/s\nKinetic\n1.688e+17 J\nPotential\n-6.257e+16 J\nTotal\n1.062e+17 J\nEccentricity\n1.0000\nRelative energy error\n1.183e-6\nElapsed\n1.02 h\nClosest so far\n1.000 R⊕"}
+{"at":"2026-12-14T06:21:10.385Z","test":"Uranus","details":"Diameter\n51,118 km\nMass\n8.68 × 10²⁵ kg\nGravity (GM/R², 1 bar)\n8.87 m/s²\nFrom Sun\n2,867 million km\nOrbit\n84 yr\nRotation\n17.2 h retrograde\nAtmosphere\nHydrogen, helium, methane\nTemperature\n−197 °C at 1 bar\nMoons\nAriel, Titania and others"}
+{"at":"2026-12-14T06:21:12.184Z","test":"collection","details":{"j":0,"heap":10169024,"documents":1,"nodes":204,"jsEventListeners":212}}
+{"at":"2026-12-14T06:21:18.742Z","test":"collection","details":{"j":2,"heap":11216492,"documents":1,"nodes":207,"jsEventListeners":211}}
+{"at":"2026-12-14T06:21:24.645Z","test":"collection","details":{"j":4,"heap":11801592,"documents":1,"nodes":207,"jsEventListeners":211}}
+{"at":"2026-12-14T06:21:30.323Z","test":"collection","details":{"j":6,"heap":11901964,"documents":1,"nodes":207,"jsEventListeners":211}}
+{"at":"2026-12-14T06:21:36.176Z","test":"collection","details":{"j":8,"heap":12227912,"documents":1,"nodes":207,"jsEventListeners":211}}
+{"at":"2026-12-14T06:21:42.102Z","test":"collection","details":{"j":10,"heap":12329364,"documents":1,"nodes":207,"jsEventListeners":211}}
+{"at":"2026-12-14T06:21:50.767Z","test":"tour stage","details":"aside h2"}
+{"at":"2026-12-14T06:22:15.009Z","test":"tour stage","details":".timeline"}
+{"at":"2026-12-14T06:22:54.652Z","test":"tour stage","details":".plot"}
+{"at":"2026-12-14T06:23:17.928Z","test":"tour stage","details":".mars"}
+{"at":"2026-12-14T06:23:29.242Z","test":"tour stage","details":"details[open]"}
+{"at":"2026-12-14T06:23:37.986Z","test":"tour stage","details":".planet"}
+{"at":"2026-12-14T06:23:38.390Z","test":"retest passed"}

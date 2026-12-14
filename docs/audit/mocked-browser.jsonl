@@ -1,0 +1,25 @@
+{"at":"2026-12-14T14:22:38.223Z","s":"cancelled late action"}
+{"at":"2026-12-14T14:22:38.609Z","s":"wrong planet blocked in explicit mode"}
+{"at":"2026-12-14T14:22:39.934Z","s":"review discard and apply"}
+{"at":"2026-12-14T14:22:42.546Z","s":"single provider failure paused with no movement"}
+{"at":"2026-12-14T14:22:48.304Z","s":"offline switch mid-plan rejected delayed target 3"}
+{"at":"2026-12-14T14:22:50.923Z","s":"mocked Gemini target 3"}
+{"at":"2026-12-14T14:22:51.922Z","s":"range Luminosity"}
+{"at":"2026-12-14T14:22:52.027Z","s":"range Star mass"}
+{"at":"2026-12-14T14:22:52.158Z","s":"range Orbital radius"}
+{"at":"2026-12-14T14:22:52.271Z","s":"range Planet mass"}
+{"at":"2026-12-14T14:22:52.380Z","s":"range Radius"}
+{"at":"2026-12-14T14:22:52.479Z","s":"range Bond albedo"}
+{"at":"2026-12-14T14:22:52.574Z","s":"range Assumed warming"}
+{"at":"2026-12-14T14:22:52.732Z","s":"range Cruise speed"}
+{"at":"2026-12-14T14:22:52.868Z","s":"range Earth time"}
+{"at":"2026-12-14T14:22:53.025Z","s":"range Hole mass"}
+{"at":"2026-12-14T14:22:53.156Z","s":"range Hover radius"}
+{"at":"2026-12-14T14:22:53.257Z","s":"range Distant time"}
+{"at":"2026-12-14T14:22:56.570Z","s":"habitat 0 recovered"}
+{"at":"2026-12-14T14:22:59.228Z","s":"habitat 1 recovered"}
+{"at":"2026-12-14T14:23:01.173Z","s":"habitat 2 recovered"}
+{"at":"2026-12-14T14:23:03.133Z","s":"habitat 3 recovered"}
+{"at":"2026-12-14T14:23:05.076Z","s":"habitat 4 recovered"}
+{"at":"2026-12-14T14:23:06.959Z","s":"habitat 5 recovered"}
+{"at":"2026-12-14T14:23:06.974Z","s":"pass"}
